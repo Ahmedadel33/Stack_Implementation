@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Linked_Stack/Linked_Stack.vcxproj" Id="d0942e15-d01f-4120-bad7-6b5aa9872d6a" />
+</Solution>
